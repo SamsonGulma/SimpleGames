@@ -1,5 +1,6 @@
 # -*- A Number Positioning Game--: Guessing a Four digit exact Number and Position of those four
 # digit number Opponent Player
+import utils.session
 name = input("Enter your Name: ")
 print("While you are playing, Your name will be " + name.upper())
 print(" ")
@@ -31,5 +32,7 @@ if type(int) == type(usersGuess):
 else:
     print("Game Over, your input character is not correct. Read the rules again, " + name + " !!!")
 
+
+# This is not finished 
 
 
